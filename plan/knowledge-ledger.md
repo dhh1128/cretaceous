@@ -49,7 +49,7 @@ Reader / Trio / Enclave. "—" means still doesn't know at the end of book 1.
 | FD | The mission was to travel forward *with* the solution, not send it | seeded **EP3** and **EP5**, completed **EP13** | D17.2 | — | ironic | @D17.2
 | FE | Impact is ~2 decades out, not centuries | **EP9**, the global alert | D17.2 | D19.7 | ironic | @D17.2 @D19.7
 | FF | The colony does not know what year it is | **EP7** (targeting confidence), completed by Benal | D17.2 | D19.7 | shared confusion → shared | @D17.2 @D19.7
-| FG | Only original colonists could return | **hidden** | D17.2 | `[-]` not in book 1 (D19.7 delivers FE and FF only) | **hidden — SU3** | @D17.2 @D19.7
+| FG | Only original colonists could return | **hidden** | D17.2 | D19.7: Benal tells the room the cure cannot be sent and only the founders could ever have carried it; the room is not told of the second jump | **hidden — SU3** | @D17.2 @D19.7
 | FH | The schism; a second jump, a thousand years <!-- @WF-secondjump.distance: 1000y --> back | D15.4 (Teva's flash) | D15.4 partial, D17.2 whole | — | shared confusion → shared | @D15.4 @D17.2
 | FI | The signal symbol | D11.6 (Keo's flash) | D11.6, meaningless | — | shared confusion | @D11.6
 | FJ | What became of the Lost Colonists | **never** | never | — | **hidden — SU4, stays dark** |
