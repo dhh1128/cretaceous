@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Vendored from novel-method `edition-1` (commit b21b9af), tools/approval_cited.py, unchanged below this line.
+"""Vendored from novel-method `edition-2` (commit c3edfbe), tools/approval_cited.py, unchanged below this line.
 
 Accept an approved file that changed only under commits citing a ruling; optionally restamp it.
 
-usage: approval_cited.py [-C <repo>]            # report stale approved files and whether each is cited
-       approval_cited.py [-C <repo>] --write    # restamp the cited ones
+usage: approval_cited.py [-C <repo>] [--cites Q-xxxx]            # report stale approved files and whether each is cited
+       approval_cited.py [-C <repo>] [--cites Q-xxxx] --write    # restamp the cited ones
 
 Runbook B1, edition 1 (Q-QFMG): keep the body hash, automate the stamp. A file whose
 `approval: approved <hash>` no longer matches its body has changed since Daniel read it. It
@@ -12,6 +12,12 @@ passes here when every commit that changed it after its marker was set names, in
 the tag of the ruling it enacts (`Q-xxxx` or `D-xxxx`). It fails when any such commit names
 none, or when the file has uncommitted changes, because an edit nothing attributes to a ruling
 is exactly what the hash exists to catch.
+
+A change that is staged but not yet committed has no commit message to cite, so under "suite
+green before commit" the cited path could never help (tick `~53xw`). The pending commit's ruling
+is therefore named in advance, with `--cites Q-xxxx` or the environment variable
+`APPROVAL_CITES`; a staged change then counts as cited by it, and the commit is expected to carry
+the same tag. A change still unstaged in the working tree fails as before.
 
 What this cannot check: that the cited tag is a ruling he gave, rather than a session's
 paraphrase of one (tensions.md `rulings`). The citation makes the claim auditable; it does not
@@ -25,6 +31,7 @@ of, its plain staleness check. The body hash is the same as Cretaceous `tools/ch
 from __future__ import annotations
 
 import hashlib
+import os
 import re
 import subprocess
 import sys
@@ -67,10 +74,16 @@ def marker_commit(repo: Path, path: str, h: str) -> str | None:
     return None
 
 
-def check(repo: Path) -> list[tuple[str, bool, str]]:
-    """(path, accepted, reason) for every approved markdown file whose body no longer matches."""
+def check(repo: Path, cites: str | None = None) -> list[tuple[str, bool, str]]:
+    """(path, accepted, reason) for every approved markdown file whose body no longer matches.
+
+    `cites` names the ruling the pending commit will cite (default: $APPROVAL_CITES)."""
     out = []
-    dirty = set(git(repo, "diff", "--name-only", "HEAD").split())
+    cites = cites if cites is not None else os.environ.get("APPROVAL_CITES")
+    if cites and not RULING_TAG.fullmatch(cites.strip()):
+        raise ValueError(f"not a ruling tag: {cites!r}")
+    unstaged = set(git(repo, "diff", "--name-only").split())
+    staged = set(git(repo, "diff", "--cached", "--name-only").split())
     for path in git(repo, "ls-files", "*.md").split():
         p = repo / path
         if not p.exists():
@@ -80,8 +93,11 @@ def check(repo: Path) -> list[tuple[str, bool, str]]:
         m = MARKER.match(lines[1]) if len(lines) > 1 else None
         if not m or body_hash(text) == m.group(1):
             continue
-        if path in dirty:
-            out.append((path, False, "uncommitted changes; commit them citing the ruling"))
+        if path in unstaged:
+            out.append((path, False, "unstaged changes; stage them and commit citing the ruling"))
+            continue
+        if path in staged and not cites:
+            out.append((path, False, "staged changes; name the pending commit's ruling with --cites or APPROVAL_CITES"))
             continue
         base = marker_commit(repo, path, m.group(1))
         if not base:
@@ -95,6 +111,8 @@ def check(repo: Path) -> list[tuple[str, bool, str]]:
                 uncited.append(sha[:7])
         if uncited:
             out.append((path, False, f"changed by commits citing no ruling: {', '.join(uncited)}"))
+        elif path in staged:
+            out.append((path, True, f"earlier changes cite a ruling; the staged change cites {cites.strip()}"))
         else:
             out.append((path, True, "every change since approval cites a ruling"))
     return out
@@ -114,8 +132,12 @@ def main(argv: list[str]) -> int:
     repo = Path(".")
     if argv[:1] == ["-C"]:
         repo, argv = Path(argv[1]), argv[2:]
+    cites = None
+    if "--cites" in argv:
+        i = argv.index("--cites")
+        cites, argv = argv[i + 1], argv[:i] + argv[i + 2:]
     repo = Path(git(repo, "rev-parse", "--show-toplevel").strip())
-    results = check(repo)
+    results = check(repo, cites)
     for path, ok, why in results:
         if ok and "--write" in argv:
             print(f"restamped {path} -> {restamp(repo, path)} ({why})")
