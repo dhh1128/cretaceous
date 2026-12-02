@@ -1,5 +1,5 @@
 ---
-approval: approved 5b69b478
+approval: approved aca469ea
 ---
 
 # Cretaceous — Milieu Brief
@@ -205,15 +205,15 @@ Teva recruiting Benal is a thesis statement: the younger generation understands 
 
 ## 6. Technology
 
-**The Founders forbade markings, and that is a founder instruction rather than colony apparatus.** No mark, no graffiti, no history — nothing written on a surface that could outlast them. <!-- @WF-markings.banned: founders --> It follows directly from *leave no evidence*, unlike the archaea and the balm and the returning, which are all the colony's own extensions of the duty. **So the kiva's walls are bare, and everyone alive grew up in a world where a wall is a thing with nothing on it.** Nobody finds that strange and no character remarks on it; `plan/foreshadow-and-motif.md` §3 budgets the motif and forbids the narration naming what it means.
+**The Founders forbade markings, and that is a founder instruction rather than colony apparatus.** No mark, no graffiti, no history — nothing written on a surface that could outlast them. <!-- @WF-markings.banned: founders --> It follows directly from *leave no evidence*, unlike the archaea and the sealing and the returning, which are all the colony's own extensions of the duty. **So the kiva's walls are bare, and everyone alive grew up in a world where a wall is a thing with nothing on it.** Nobody finds that strange and no character remarks on it; `plan/foreshadow-and-motif.md` §3 budgets the motif and forbids the narration naming what it means.
 
 **Hard tech — "old-tech."** Metal, polymer, electronics. Dangerous because it leaves geological trace across 66 million years. Kept only inside Enclave, inventoried individually, used almost never. Taking it beyond the impact radius is the deepest taboo: a lost blade could survive to be found. **The colony has lived that fear once.** A first-generation explorer lost Enclave's machete in a river, and two suited explorers were killed by crocs digging it out of the mud. It lies wrapped on the Repository's taboo shelf, and every explorer's child knows what it cost.
 
-**The duty is a founder instruction. The apparatus is not, and the distinction is load-bearing.** The prime directive — leave no evidence that could make a paradox — came through the transit with them and has never been in question. What came through with it was a *plan*: sit at ground zero, for many months or at the outside a handful of years, and be erased. **Nobody wrote a doctrine for living eighty kilometers <!-- @WF-route.overland: 80km --> inland for two hundred years, because nobody expected to.** So every mechanism below — the archaea, the wrappings, the weekly balm, the returning, a spike built to rot — is the colony extending an instruction it was given into a situation it was not given instructions for.
+**The duty is a founder instruction. The apparatus is not, and the distinction is load-bearing.** The prime directive — leave no evidence that could make a paradox — came through the transit with them and has never been in question. What came through with it was a *plan*: sit at ground zero, for many months or at the outside a handful of years, and be erased. **Nobody wrote a doctrine for living eighty kilometers <!-- @WF-route.overland: 80km --> inland for two hundred years, because nobody expected to.** So every mechanism below — the archaea, the wrappings, the weekly sealing, the returning, a spike built to rot — is the colony extending an instruction it was given into a situation it was not given instructions for.
 
 **Which is why the taboos are as hard as they are.** They are the terms the leavers accepted in the third year at Genesis in exchange for permission to go (§3). A rule you adopted as the price of getting your way is held harder than one you were handed, and it hardens further in the generation that inherits it without the argument. **The Traditionalists are not superstitious and they are not wrong about the duty.** What has drifted is not the obligation; it is the belief that the apparatus came down from the founders rather than being built here, by people who knew exactly what they were improvising. <!-- @WF-corruption.kind: drift -->
 
-The **failsafe** is elegant and worth using. Every old-tech item is wrapped in bindings impregnated with dormant engineered archaea. If the custodians miss the weekly nutrient-balm ritual, or the chamber floods or collapses, the archaea wake and reduce metal to rust and polymer to sterile sludge within hours. *Their mistakes will die with them.* The wrappings smell faintly of soured figs.
+The **failsafe** is elegant and worth using. Every old-tech item is wrapped in bindings impregnated with dormant engineered archaea. **The Repository is underground and damp gets in, so every week the custodians renew a wax seal over the wrappings.** Dry, the archaea sleep, as they do on the treated gear (below); if the custodians miss a week's sealing, or the chamber floods or collapses, damp reaches them and they wake and reduce metal to rust and polymer to sterile sludge within hours. *Their mistakes will die with them.* The wrappings smell faintly of soured figs.
 
 **The Repository itself:** dug between the buttressed roots of an ancient conifer and a cluster of limestone boulders. The door is an **unworked limestone slab hung on a fiber cord**, which runs up over a greased hardwood saddle in the boulders to a net of stones that nearly balances it, so a steady pull on the cord lifts the slab and easing off lets it down. <!-- @WF-repository.door: counterweighted-slab --> Nothing about it is pneumatic or powered, and nothing scrapes; it rises with the creak of cord on wood. **The cord is soaked in the archaea**, like every binding on field gear, so if the Repository were ever abandoned and left to the wet, the cord would rot through and the slab would drop shut on what was inside. Inside, lit yellow-green by ceiling lightmold, the air is **limestone-damp and heavy with the sterile, electric tang of old-tech: ozone, polymer, and dormant circuits.** Skeletal racks of lashed branches, almost all of them empty.
 
@@ -265,11 +265,11 @@ So the right instrument is not a pass/fail test. It is a **ledger of accepted ri
 
 **So nobody has a solution, and that is still the point.** Sila is not paranoid; she is looking at a promise she cannot verify, a downside with no floor, and a list nobody can shorten, and choosing rigidity because rigidity is the only available response. And the Brancher position is strengthened by the same facts: the risk cannot be eliminated no matter what they give up, so the doctrine is theater — why not use the metal? **Both factions are correct, which is exactly what the nuance arc requires.**
 
-**The trap this ranking exists to prevent, stated as a prohibition.** Do not write a character concluding that any of it is safe enough to stop bothering with, because the downside has no floor and it compounds (the two bullets above). The chert knife stays forbidden, the archaea stay on the wrappings, the weekly balm still happens, and nobody stops caring about a lost blade — **the ranking is about where the fear is sharpest, not about where it stops.**
+**The trap this ranking exists to prevent, stated as a prohibition.** Do not write a character concluding that any of it is safe enough to stop bothering with, because the downside has no floor and it compounds (the two bullets above). The chert knife stays forbidden, the archaea stay on the wrappings, the weekly sealing still happens, and nobody stops caring about a lost blade — **the ranking is about where the fear is sharpest, not about where it stops.**
 
 ### What the object rules actually are
 
-**Old-tech:** finite metal and polymer relics, inventoried, used only in the direst emergency, never taken outside, wrapped in archaea that dissolve them if the weekly balm is missed.
+**Old-tech:** finite metal and polymer relics, inventoried, used only in the direst emergency, never taken outside, wrapped in archaea that dissolve them if the weekly sealing is missed.
 
 **Bio-safe** is not "primitive" — it is anything in the first two tiers above. It **rots**, or it is a **natural object**. Anything durable and recognizably worked fails, and fails worse than metal, because metal corrodes and their archaea eat it.
 
@@ -301,7 +301,7 @@ Shafts, handles and bindings are **soaked in an archaea solution and dried.** Dr
 
 | object | kept dormant by | wakes on |
 |---|---|---|
-| Repository old-tech | the weekly nutrient balm, indoors, dry | a lapsed ritual, or flood |
+| Repository old-tech | the weekly wax sealing, indoors, dry | a lapsed ritual, or flood |
 | field weapons | **being dry** | sustained wetting |
 | suits, and bodies | **being alive** | confirmed death |
 

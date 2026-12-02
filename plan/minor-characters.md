@@ -1,5 +1,5 @@
 ---
-approval: approved f33b103e
+approval: approved 7534ce07
 ---
 
 # Character register
@@ -28,7 +28,7 @@ Entries marked `[?]` were invented to close a gap and are cheap to change. They 
 
 **And now the returning makes it much worse than that.** *(See `milieu-brief.md` §4.)* A croc took her <!-- @WF-yara.cause: croc -->, so **there was no rite.** <!-- @WF-yara.rite: none --> No laying out, no mourning, no balm, no vigil, no mats lying flat by morning. Yara is the one member of this family who was not returned to the earth, and in a culture with no graves and no bones, that is not a lesser loss — it is the only kind of loss that leaves anything behind. Nobody in the family has ever said this out loud and nobody should say it in the novel.
 
-It also explains Joram and Riel's custodianship. They keep the objects whose whole function is to leave no trace, weekly, with a balm, because the one time it mattered most it did not happen. **And it means Keo going unsuited is not generic recklessness** — it is risking the exact failure that took his sister, in the one dimension this society cannot forgive. He knows that when he leaves the third suit on the rack. So does his father.
+It also explains Joram and Riel's custodianship. They keep the objects whose whole function is to leave no trace, weekly, with a wax seal, because the one time it mattered most it did not happen. **And it means Keo going unsuited is not generic recklessness** — it is risking the exact failure that took his sister, in the one dimension this society cannot forgive. He knows that when he leaves the third suit on the rack. So does his father.
 
 ## Teva's family
 
