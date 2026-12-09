@@ -1,5 +1,5 @@
 ---
-approval: approved aca469ea
+approval: approved ef5ab9ca
 ---
 
 # Cretaceous — Milieu Brief
@@ -293,7 +293,7 @@ Maintaining this arsenal requires regular dangerous harvesting trips — teeth c
 
 ### The failsafe on field gear: dry is dormant
 
-Shafts, handles and bindings are **soaked in an archaea solution and dried.** Dry, the culture sleeps indefinitely. **Sustained wetting wakes it**, and the wood begins to go. Not a splash and not a river crossing — *wet, and staying wet.* There is a threshold and there is a recovery: get it dry within a day or so and nothing has happened.
+Shafts, handles and bindings are **soaked in an archaea solution and dried.** Dry, the culture sleeps indefinitely. **Sustained wetting wakes it**, and the wood begins to go. Not a splash and not a river crossing — *wet, and staying wet.* There is a threshold and there is a recovery: get it dry within a day or so and nothing has happened. **The gear is soaked in a weak solution, and that is why it is slow.** Once woken it works like rot sped up, over days: bindings soften, shafts go spongy, and what it has eaten does not come back when the gear dries. The Repository's wrappings and the suits carry the culture concentrated, to finish in hours, because what they hold must be gone.
 
 **This is the existing rule generalized, not a new one.** `content/superseded/04.2.md` already has the Repository's archaea waking "if the chamber was breached by flood or rockfall." Water is already the activator. It simply hadn't been applied to the gear that actually goes outside.
 
