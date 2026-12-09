@@ -78,7 +78,7 @@ def illustrations() -> dict[str, str]:
         # master adds nothing on paper and swells the epub, and Kindle charges delivery
         # by the megabyte.
         if im.width > MAX_WIDTH:
-            im = im.resize((MAX_WIDTH, round(im.height * MAX_WIDTH / im.width)), Image.LANCZOS)
+            im = im.resize((MAX_WIDTH, max(1, round(im.height * MAX_WIDTH / im.width))), Image.LANCZOS)
         im.convert("L").save(dest, "JPEG", quality=92, dpi=(300, 300))
         alt = alt.replace("[", "\\[").replace("]", "\\]")
         out[sid] = f"![{alt}]({dest.relative_to(ROOT)}){{.illustration}}"
