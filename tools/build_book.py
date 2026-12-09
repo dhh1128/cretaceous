@@ -33,6 +33,7 @@ FRONT = re.compile(r"\A---\n.*?\n---\n", re.S)
 COMMENT = re.compile(r"<!--.*?-->", re.S)
 MANIFEST = ROOT / "build" / "illustrations.txt"
 ART_OUT = ROOT / ".ignored" / "art"
+MAX_WIDTH = 1400
 
 
 def illustrations() -> dict[str, str]:
@@ -73,6 +74,11 @@ def illustrations() -> dict[str, str]:
             flat = Image.new("RGBA", im.size, "white")
             flat.alpha_composite(im)
             im = flat
+        # 1400 px across is about 325 dpi at the paperback's 4.3in image width. A larger
+        # master adds nothing on paper and swells the epub, and Kindle charges delivery
+        # by the megabyte.
+        if im.width > MAX_WIDTH:
+            im = im.resize((MAX_WIDTH, round(im.height * MAX_WIDTH / im.width)), Image.LANCZOS)
         im.convert("L").save(dest, "JPEG", quality=92, dpi=(300, 300))
         alt = alt.replace("[", "\\[").replace("]", "\\]")
         out[sid] = f"![{alt}]({dest.relative_to(ROOT)}){{.illustration}}"
