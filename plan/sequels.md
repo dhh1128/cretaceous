@@ -1,5 +1,5 @@
 ---
-approval: unapproved
+approval: approved 3efb083f
 ---
 
 # The sequels — shape of books 2 and 3
@@ -28,6 +28,8 @@ Marked `[?]` items are session inference, not rulings.
 **And it lets him make sense of what the Watch is for.** With the link open, **Omya can pass along a perfect copy of the founders' table, with Teva's help** — the moon's calendar as the founders predicted it, held unchanged for two hundred years in the memory of a woman who cannot retain a protein fold and can still recite the stars; checked against observed coverings, it dates them *(`plan/milieu-brief.md` §5)*. The knowledge nobody valued turns out to be the instrument.
 
 `[?]` **Keo's thread is not settled.** He has graduated to the explorers. There should be romantic tension with Teva and possibly a second interest, so confusion. One candidate occupation: searching for things the original colonists lost on the surveys and moves between Genesis and Enclave — which would give him a reason to be out in the world, keep him on the route the first book crossed, and let him find physical evidence the others cannot.
+
+`[~]` **Keo and the new custodians.** The Council chose replacements for Joram and Riel while the three were gone, probably someone near Keo's age or a little older, and the walk has since shown that Keo has the skills his parents kept him from using. His resentment of whoever was chosen can play out in book 2 (`plan/minor-characters.md`, Riel).
 
 ### Book 2 ends on two things
 
