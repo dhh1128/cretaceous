@@ -1,5 +1,5 @@
 ---
-approval: approved 6bd73193
+approval: approved 41487cff
 ---
 
 # Character register
@@ -18,7 +18,7 @@ Entries marked `[?]` were invented to close a gap and are cheap to change. They 
 
 **Joram** — father. Explorer, suit custodian. A heavy sleeper (`content/superseded/04.1.md`). Sat with his arms crossed through the Council debate and said nothing, and when Keo looked at him he had nothing in his face but fear (`content/superseded/03.1.md:74`). That fear is not cowardice, and the novel owes the reader an answer about what it was. **At the remembering the village held for the three after the flood, his turn to say Keo's name came and he said nothing**; the village could not agree whether it was refusal or only Joram, and nobody explains it (`plan/voice-sheets.md:181`, *only by implication*). Riel counts it at D19.8, and Keo reads what it meant in his face at D19.7.
 
-**Riel**, called **Ri** — mother. Explorer, suit custodian. Has proximity sense of her own, which is why she half-wakes when Keo is stealing from them. Both parents are implicated and confined after the theft, which is the reason no skilled rescue party follows. **At the remembering for the three she would not say Keo's name, so the rite was never finished.** She tells Keo at the D19.8 reunion in her own register, low at his ear: *They said your name at the returning ground. Everybody but two.*
+**Riel**, called **Ri** — mother. Explorer, suit custodian. Has proximity sense of her own, which is why she half-wakes when Keo is stealing from them. Both parents are implicated and confined after the theft, which is the reason no skilled rescue party follows. **On the night of the theft the Council takes the Repository from them and puts them under guard; once the village has held the three dead, it calls a sitting for the evening of Day 19 to make the loss permanent**, never custodians again and never back on the wall. Not banishment, which here would be a death outside (`plan/milieu-brief.md` §4). The three land that afternoon, before the sitting opens, and the Council that meets sits on them instead; Hesh frees the custodians from guard at D19.8 and leaves their standing to the next day's sitting. **At the remembering for the three she would not say Keo's name, so the rite was never finished.** She tells Keo at the D19.8 reunion in her own register, low at his ear: *They said your name at the returning ground. Everybody but two.*
 
 **Yara** — Keo's younger sister. Dead.
 
