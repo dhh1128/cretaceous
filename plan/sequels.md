@@ -1,5 +1,5 @@
 ---
-approval: approved 3efb083f
+approval: approved ff9b724e
 ---
 
 # The sequels — shape of books 2 and 3
@@ -46,7 +46,7 @@ Marked `[?]` items are session inference, not rulings.
 Benal discards theories before he settles on the true one. These are the candidates and why each falls; the order and the objections are session work, with outside models consulted on a neutral statement of the problem.
 
 - `[?]` **Theory 0: the Branchers are right.** Every backward jump makes a branch, so nothing done here touches home. His father's faith and his own. **Falls to the capsule:** a branch opened at −1000 has no cause to contain the founders' arrival at year 0, which came from outside, so nobody would be at year 206 to dig the capsule up.
-- `[?]` **Theory 1: one timeline, so the Traditionalists were right.** The capsule is an act at −1000 reaching year 206 on the same history (the morning he wakes sweating). **Falls to its consequence:** on one timeline the open emigration of book 3 is impossible unless its ruins were always in the rock, and the founders' fear would have been justified. It is despair, and he cannot make it agree with the twenty-first century's empty geology.
+- `[?]` **Theory 1: one timeline, so the Traditionalists were right.** The capsule is an act at −1000 reaching year 206 on the same history (the morning he wakes sweating). **Falls to its consequence:** on one timeline the open emigration of book 3 is impossible unless its ruins were always in the rock, and the founders' fear would have been justified. It is despair, and he cannot make it agree with the twenty-first century's empty geology. **The capsule is also a counterexample to his own book-1 claim that the cure cannot be sent** (D19.7): Elias never lived in Benal's time, and what he buried reached it anyway, by waiting in the rock. So either things left here can reach home, and the founders' fear was right and the cure could be sent the same way, or they cannot, and the capsule should not be here. Benal does not see this in book 1; it is what wakes him.
 - `[?]` **Theory 2: entanglement runs over the whole span between arrival and origin.** A founder who arrived at 66 Mya from 2050 could stop anywhere between, which would let Cecilia come to year 206. **Falls to the founders' own plate**, whose return rule is lived time only (`kb/worldbuilding/benals-equation.md`: a founder at 66 Mya cannot go forward to 1950), and it still leaves one timeline where clues reach home.
 - `[?]` **Theory 3: backward jumps select a consistent past.** Many possible pasts, and only the one consistent with the traveler's later appearance permits the jump. **Falls as fatalism:** it is Theory 1 in different words, and it forbids any act the record does not already hold.
 - `[?]` **Theory 4: Genesis is a nexus where time and place entanglement combine.** It fits the scar and the flashes. **Falls to symmetry:** if standing on the scar let Cecilia reach a time she never lived, it would let the descendants reach 2050, and book 1's stranding dies.
