@@ -1,5 +1,5 @@
 ---
-approval: approved 88d1c871
+approval: approved c480c5bf
 ---
 
 # Cretaceous — Milieu Brief
@@ -171,7 +171,7 @@ Every colonist carries, as one of the universal baseline upgrades, an engineered
 
 **What this costs them, and it is the point.** Nobody has a grave to visit. Teva's mother is not anywhere. There is no place to go and be sad in. A culture that erases its own dead as a condition of its mission has to carry grief somewhere else, and where it carries it is worth deciding.
 
-**And the practical consequences are real:** a body cannot be scavenged, cannot rot, cannot draw predators to a settlement, and cannot be lost. Which is why a death *outside* — taken by something, carried off — is the worst thing that can happen to a family here. It is not only bereavement. It is a failure of the rite. **A death outside still gets the remembering and the names**; what it lacks is the washing and the balm, and that lack is the failure. Yara had one. So did the three, after the flood, when the village held them dead; Joram said nothing at his turn and Riel would not say Keo's name, so it was never finished (`plan/minor-characters.md`).
+**And the practical consequences are real:** a body cannot be scavenged, cannot rot, cannot draw predators to a settlement, and cannot be lost. Which is why a death *outside* — taken by something, carried off — is the worst thing that can happen to a family here. It is not only bereavement. It is a failure of the rite. **A death outside still gets the remembering and the names**; what it lacks is the washing and the balm, and that lack is the failure. Yara had one. So did the three, `[-]` after the storm of Night 14, when the village held them dead; Joram said nothing at his turn and Riel would not say Keo's name, so it was never finished (`plan/minor-characters.md`).
 
 **Names, and what a society with no graves keeps instead.** A name is not retired forever, and it is not free either. **A name may be given again only when nobody living remembers the person who carried it** — because memory is the only monument they have, and reusing a name while someone still holds the first one dims them. So the rule is not an accounting rule; it is a courtesy to the living. It has roughly a three-generation horizon, it is enforced by nothing but everyone's opinion, and there will be arguments about particular names. The names in use, plus the names nobody will touch yet, are the closest thing to a cemetery in this world.
 
