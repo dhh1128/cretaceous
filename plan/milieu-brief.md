@@ -1,5 +1,5 @@
 ---
-approval: approved 9a56b330
+approval: approved 88d1c871
 ---
 
 # Cretaceous — Milieu Brief
@@ -351,7 +351,7 @@ Nobody is compelled to accept/apply upgrades, but declining is read by others in
 
 **A Seeding is also a treatment, and it has to come early.** <!-- @WF-seeding.acute: early-only --> A T-cell seeding given early in a stingburn turns most of them over a day or two; given late, it does not. Lumea's was given and did not take. So when a child is dying, a dose that night would already be too late, and everyone who knows the work knows it.
 
-**Naming.** A birth name, informal and provisional. A **True Name** at roughly three, once the critical early seedings are survived — this is the passage out of *yazhi* into personhood, and it matters more than any individual seeding. An adult name at fourteen or fifteen, when all seedings are complete. **The adult name begins adulthood rather than conferring it**: it is a passage entered at fourteen or fifteen and complete by about eighteen, so a sixteen-year-old with an adult name is still told *you're not an adult yet*, and is still a child to his mother. Alira in scene D1.1 was two and a half: named, and therefore a person, and therefore a death the community must count. @D1.1
+**Naming.** A birth name, informal and provisional, given at the neonatal seeding, the first seeding after birth, so a baby nobody could seed has no name at all. A **True Name** at roughly three, once the critical early seedings are survived — this is the passage out of *yazhi* into personhood, and it matters more than any individual seeding. An adult name at fourteen or fifteen, when all seedings are complete. Each of the three names marks a step in the seedings. **The adult name begins adulthood rather than conferring it**: it is a passage entered at fourteen or fifteen and complete by about eighteen, so a sixteen-year-old with an adult name is still told *you're not an adult yet*, and is still a child to his mother. Alira in scene D1.1 was two and a half: named, and therefore a person, and therefore a death the community must count. @D1.1
 
 ## 8. The crisis
 
