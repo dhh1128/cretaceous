@@ -1,5 +1,5 @@
 ---
-approval: approved b5d50d2e
+approval: approved fa6dfcc8
 ---
 
 # AI tells — the blacklist
@@ -290,3 +290,9 @@ The same edit made smaller changes everywhere else:
 > D14.2 ended: *…and the sea poured down his throat into his chest, and he went out. / The suit kept him up.* "Line 123 is a classic mistake. We diminish the power of the scene by saying too much. Cut that line and the reader has to turn the page; leave it, and the reader can stop comfortably. We need to look for this mistake and eliminate it everywhere."
 
 **Rule.** A scene that ends on danger, a question or a loss ends there. Do not add a last line (`prompts/ai-tells-blacklist.md` §36, his D14.2 ruling above) that answers the question the ending raises, reassures the reader that someone survived, or settles a feeling the next scene should settle. The test: if the last line were cut, would the reader have more reason to turn the page? Then cut it. Scenes whose map ending is SETTLED or RESOLVE may close; THREAT, QUESTION, REVEAL and HELD endings stop on the open thing.
+
+## 37. The contrastive *and*
+
+> D3.1, the rebuild: *They were already past a man's height, and nowhere near the top.* "It is the conjunction. I would have used 'though', because the two halves of the sentences are contrastive. Repeatedly, I see AIs use 'and' in this case, and I'm puzzled about it."
+
+**Rule.** When two clauses pull against each other (expectation and result, effort and failure, a concession and its claim), join them with *but*, *though* or *yet*, or break the sentence. A flat *and* there declines to say what the relation is, and it reads as a borrowed deadpan. Additive, sequential and causal *and* are untouched, and so is a run of actions that is working as rhythm (§30).
