@@ -1,5 +1,5 @@
 ---
-approval: approved 075d40d4
+approval: approved 82457c4b
 ---
 
 # Cretaceous — Milieu Brief
@@ -335,7 +335,7 @@ Viral vectors carrying genetic modification, cultured from human cell lines in t
 
 Nobody is compelled to accept/apply upgrades, but declining is read by others in Enclave as neglect.
 
-**Baseline, in nearly everyone:** immune enhancement, digestive adaptation to Cretaceous flora, a proximity sense `[retired]`, and **the returning flora** — the engineered gut bacteria that reduce the body after death. Nobody counts that last one as an upgrade. It is simply what happens to a person, and every colonist has carried it since infancy. See §4, *Death, and the returning*.
+**Baseline, in nearly everyone:** immune enhancement, which begins with the newborn rust-red seeding and is what lets people drink untreated water and eat raw fish and clams without most parasites taking hold (D2.4, D3.3, D13.2; a baby without it is kept to its mother's milk and washed in boiled water), digestive adaptation to Cretaceous flora, a proximity sense `[retired]`, and **the returning flora** — the engineered gut bacteria that reduce the body after death. Nobody counts that last one as an upgrade. It is simply what happens to a person, and every colonist has carried it since infancy. See §4, *Death, and the returning*.
 
 **Variable:** enhanced vision (tetrachromatic, low-light, UV), enhanced hearing, enhanced smell, proprioception, magnetic sense, bone density, muscle efficiency, endurance, thermal regulation, accelerated healing, venom resistance, and mental projection — rare in full expression.
 
