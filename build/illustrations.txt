@@ -8,3 +8,4 @@
 # masters are never touched. Ink pieces only: the book's interior is black and white.
 
 D2.3 | art/D2.3-nests.png | Ink wash painting: very tall conifers in morning haze, a thatched platform hanging on ropes between their trunks, a boy climbing the rope ladder beneath it, and a woman kneeling at a cook pit under a thatch roof.
+D19.4 | art/D19.4-wig.png | Ink wash painting: on a flooded plain a long-necked sauropod rears up out of the water, its herd wading behind it under palms and tall conifers, while the wig skims low over the water in the foreground, its reflection beneath it.
