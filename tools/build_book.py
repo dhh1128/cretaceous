@@ -36,6 +36,22 @@ ART_OUT = ROOT / ".ignored" / "art"
 MAX_WIDTH = 1400
 
 
+def deepen(im, black: int):
+    """Stretch a grayscale image so the gray level `black` prints as solid black.
+
+    The paper is the tone 5% of the pixels are lighter than. It and everything above
+    it are left alone, so the page's white still matches the other pieces.
+    """
+    seen, target = 0, 0.95 * im.width * im.height
+    for paper, count in enumerate(im.histogram()):
+        seen += count
+        if seen >= target:
+            break
+    if black >= paper:
+        raise ValueError(f"black={black} is not darker than the paper, {paper}")
+    return im.point([v if v >= paper else max(0, round((v - black) * paper / (paper - black))) for v in range(256)])
+
+
 def illustrations() -> dict[str, str]:
     """Scene id -> the markdown paragraph that shows its illustration."""
     from PIL import Image  # only the --art build needs Pillow
@@ -50,9 +66,15 @@ def illustrations() -> dict[str, str]:
         if not line.strip() or line.startswith("#"):
             continue
         fields = [f.strip() for f in line.split(" | ")]
-        if len(fields) != 3 or not all(fields):
-            sys.exit(f"{MANIFEST.name}:{n}: want 'scene | image | alt text'")
-        sid, src, alt = fields
+        if len(fields) not in (3, 4) or not all(fields):
+            sys.exit(f"{MANIFEST.name}:{n}: want 'scene | image | alt text', then optionally '| black=N'")
+        sid, src, alt = fields[:3]
+        black = 0
+        if len(fields) == 4:
+            m = re.fullmatch(r"black=(\d{1,3})", fields[3])
+            if not m:
+                sys.exit(f"{MANIFEST.name}:{n}: the fourth field is black=N, not {fields[3]!r}")
+            black = int(m.group(1))
         if sid in out:
             sys.exit(f"{MANIFEST.name}:{n}: {sid} is listed twice")
         master = (ROOT / src).resolve()
@@ -79,7 +101,13 @@ def illustrations() -> dict[str, str]:
         # by the megabyte.
         if im.width > MAX_WIDTH:
             im = im.resize((MAX_WIDTH, max(1, round(im.height * MAX_WIDTH / im.width))), Image.LANCZOS)
-        im.convert("L").save(dest, "JPEG", quality=92, dpi=(300, 300))
+        im = im.convert("L")
+        if black:
+            try:
+                im = deepen(im, black)
+            except ValueError as e:
+                sys.exit(f"{MANIFEST.name}:{n}: {e}")
+        im.save(dest, "JPEG", quality=92, dpi=(300, 300))
         alt = alt.replace("[", "\\[").replace("]", "\\]")
         out[sid] = f"![{alt}]({dest.relative_to(ROOT)}){{.illustration}}"
     return out

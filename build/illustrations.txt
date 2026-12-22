@@ -1,9 +1,13 @@
-# Interior illustrations: one line per piece, three fields separated by " | ".
+# Interior illustrations: one line per piece, fields separated by " | ".
 #
-#   scene id | master image in art/ | alt text (read aloud by e-reader accessibility)
+#   scene id | master image in art/ | alt text (read aloud by e-reader accessibility) | black=N (optional)
 #
-# build_book.py --art puts each piece just before the § that opens its scene; a scene
-# that opens its chapter is refused for now (see build_book.py). It writes a
+# black=N is for a piece that would print pale: the gray level N (0-255) in the master
+# becomes solid black in the book's copy, the tones between it and the paper stretch
+# to fit, and the paper itself does not change.
+#
+# build_book.py --art puts each piece just before the § that opens its scene, or, when
+# the scene opens its chapter, after the chapter's label as a frontispiece. It writes a
 # grayscale JPEG of the master to .ignored/art/ for the pdf, epub and docx. The
 # masters are never touched. Ink pieces only: the book's interior is black and white.
 
@@ -11,5 +15,5 @@ D2.3 | art/D2.3-nests.png | Ink wash painting: very tall conifers in morning haz
 D19.4 | art/D19.4-wig.png | Ink wash painting: on a flooded plain a long-necked sauropod rears up out of the water, its herd wading behind it under palms and tall conifers, while the wig skims low over the water in the foreground, its reflection beneath it.
 D4.2 | art/D4.2-moths-ink.png | Ink wash painting: a tall young man stands in a dim forest of giant tree ferns, face lifted to a shaft of light where dozens of pale moths drift over a fallen, moss-covered trunk.
 D15.1 | art/D15.1-beach-ink.png | Ink wash painting: three battered teenagers hold on to each other on a bare shore under a storm sky, wreckage and seaweed strewn behind them and a ruined arched building beyond the flooded ground.
-D7.2 | art/D7.2-crocs-ink.png | Ink wash painting: a wide, still river at sunset, two broken stones in the foreground and, far out on the water, a few crocodile heads barely breaking the surface.
+D7.2 | art/D7.2-crocs-ink.png | Ink wash painting: a wide, still river at sunset, two broken stones in the foreground and, far out on the water, a few crocodile heads barely breaking the surface. | black=52
 D10.3 | art/D10.3-noli-ink.png | Ink wash painting: a feathered dinosaur walks toward us between ferns at night, upright on two legs, a small gray animal carried crosswise in its jaws.
