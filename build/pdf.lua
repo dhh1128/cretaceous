@@ -70,6 +70,21 @@ local function is_label(blk, prev)
       or (prev.t == 'RawBlock' and prev.text:match('epigraph%-end')))
 end
 
+-- An illustration, already a float by the time Blocks runs (pandoc's typewise
+-- traversal converts every Para before it calls Blocks).
+local function is_art(blk)
+  return blk and blk.t == 'RawBlock' and blk.format == 'latex'
+    and blk.text:match('includegraphics') ~= nil
+end
+
+-- The block before i, looking past any illustration, so a chapter's first
+-- paragraph stays flush left when a frontispiece sits between it and the label.
+local function before(blocks, i)
+  local j = i - 1
+  while j > 0 and is_art(blocks[j]) do j = j - 1 end
+  return j
+end
+
 -- LaTeX indents every paragraph but the first after a heading. A paragraph
 -- opening a new scene should read the same way, so kill its indent too.
 function Blocks(blocks)
@@ -79,7 +94,7 @@ function Blocks(blocks)
       blk = pandoc.RawBlock('latex', '\\vspace{12pt}\\begin{center}' .. to_latex(blk.content)
         .. '\\end{center}\\vspace{0.5\\baselineskip}')
     elseif blk.t == 'Para' and i > 1 and (is_scene_break(blocks[i - 1])
-        or is_label(blocks[i - 1], blocks[i - 2])) then
+        or is_label(blocks[before(blocks, i)], blocks[before(blocks, i) - 1])) then
       blk.content:insert(1, pandoc.RawInline('latex', '\\noindent '))
     end
     out:insert(blk)

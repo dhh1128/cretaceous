@@ -122,10 +122,9 @@ def build(ids: bool = False, art: bool = False) -> str:
         # The epigraph comes first, then the label (day, POV, place), then the prose (Daniel, 2026-11-11).
         text = re.sub(r"\A(\*[^*\n]+\*)\n\n(<!-- epigraph: EP\d+ -->\n(?:>.*\n?)+)", r"\2\n\1\n", text)
         # An illustration goes before the § that opens its scene, so the paragraph after
-        # the break still follows the break. A chapter's first scene has no §, and no
-        # placement there is right yet: before the heading lands it in the previous
-        # chapter's epub file, and after the label breaks the flush-left first
-        # paragraph. So it is refused until a piece needs it.
+        # the break still follows the break. A chapter's first scene has no §, so its
+        # illustration is a frontispiece: after the chapter's label and epigraph, before
+        # its first paragraph (Daniel, Q-EF0R). The filters keep that paragraph flush left.
         for sid, para in pieces.items():
             marker = f"<!-- scene: {sid} -->"
             if marker not in text:
@@ -133,8 +132,7 @@ def build(ids: bool = False, art: bool = False) -> str:
             placed.add(sid)
             new = re.sub(rf"§(\s*){re.escape(marker)}", lambda m: f"{para}\n\n§{m.group(1)}{marker}", text)
             if new == text:
-                sys.exit(f"{MANIFEST.name}: {sid} opens {path.name}; a chapter's first scene "
-                         "cannot carry an illustration yet")
+                new = text.replace(marker, f"{para}\n\n{marker}", 1)
             text = new
         text = re.sub(r"<!-- scene: (D\d+\.\d+) -->", scene, text)
         out.append(f"## {n}\n\n" + COMMENT.sub("", text).strip())
