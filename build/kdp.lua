@@ -90,6 +90,25 @@ local function is_label(blk, prev)
     and prev and (prev.t == 'Header' or prev.t == 'BlockQuote')
 end
 
+-- An illustration and the page breaks around it, as they stand when Blocks runs
+-- (pandoc's typewise traversal converts every Para first): a Div in an epub, a
+-- page-broken image paragraph in a docx.
+local function is_art(blk)
+  if not blk then return false end
+  if blk.t == 'Div' and blk.classes:includes('illustration') then return true end
+  if blk.t == 'Para' and #blk.content == 1 and blk.content[1].t == 'Image'
+    and blk.content[1].classes:includes('illustration') then return true end
+  return is_page_break(blk)
+end
+
+-- The block before i, looking past an illustration, so a chapter's first
+-- paragraph stays flush left when a frontispiece sits between it and the label.
+local function before(blocks, i)
+  local j = i - 1
+  while j > 0 and is_art(blocks[j]) do j = j - 1 end
+  return j
+end
+
 -- Two passes over each block list:
 --   * drop a front-matter <hr> that sits right before a chapter heading — it
 --     would double up with the heading style's own page break, leaving a blank
@@ -111,8 +130,8 @@ function Blocks(blocks)
       nxt.content = inl
     elseif is_label(blk, blocks[i - 1]) then
       out:insert(styled('Chapter Label', { blk }))
-    elseif blk.t == 'Para' and i > 1 and (is_scene_break(blocks[i - 1])
-        or is_label(blocks[i - 1], blocks[i - 2])) then
+    elseif blk.t == 'Para' and i > 1 and not is_art(blk) and (is_scene_break(blocks[i - 1])
+        or is_label(blocks[before(blocks, i)], blocks[before(blocks, i) - 1])) then
       out:insert(styled('First Paragraph', { blk }))
     else
       out:insert(blk)
