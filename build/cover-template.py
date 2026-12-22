@@ -3,7 +3,10 @@
 
     uv run --with pillow python3 build/cover-template.py [pages] [out.png]
 
-Defaults: 284 pages (the fifth-draft interior), ~/Downloads/drift/drift-cover-template.png.
+Defaults: 293 pages (the seventh-draft interior with its six illustrations), ~/Downloads/drift/drift-cover-template.png.
+`pages` is the page count of the interior PDF. KDP rounds an odd count up to an even one
+(help topic G201857950), so the spine is drawn for the rounded count.
+
 Geometry is KDP's (help topic G201953020): 6x9in trim, cream paper at 0.0025in per
 page of spine, 0.125in bleed on the outside edges, text kept 0.125in inside trim and
 0.0625in from each spine fold. 600 DPI so every guide lands on a whole pixel.
@@ -22,7 +25,8 @@ TRIM_W, TRIM_H, BLEED = 6.0, 9.0, 0.125
 PER_PAGE = 0.0025  # cream
 SAFE, SPINE_SAFE = 0.125, 0.0625
 
-pages = int(sys.argv[1]) if len(sys.argv) > 1 else 284
+pages = int(sys.argv[1]) if len(sys.argv) > 1 else 293
+pages += pages % 2  # KDP rounds up to even
 out = Path(sys.argv[2]) if len(sys.argv) > 2 else Path.home() / "Downloads/drift/drift-cover-template.png"
 
 spine = pages * PER_PAGE
@@ -38,7 +42,8 @@ img = Image.new("RGB", (px(W), px(H)), "white")
 d = ImageDraw.Draw(img)
 
 def font(size_in):
-    for name in ("/System/Library/Fonts/Helvetica.ttc", "/System/Library/Fonts/Supplemental/Arial.ttf"):
+    for name in ("/System/Library/Fonts/Helvetica.ttc", "/System/Library/Fonts/Supplemental/Arial.ttf",
+                 "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"):
         try:
             return ImageFont.truetype(name, px(size_in))
         except OSError:
