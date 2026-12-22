@@ -60,7 +60,7 @@ The story runs nineteen days <!-- @WF-story.span: 19d -->. A child dies in the V
 
 ### `publish/` — what goes to KDP
 
-The files for the seventh-draft edition, with the interior illustrations: `drift.epub` (Kindle interior), `drift-cover-kindle.jpg` (1562×2500), `drift-interior.pdf` (6×9in paperback, 293 pages) and `drift-cover-paperback.pdf` (full wrap for a 294-page spine, cream paper). The two interiors are copies of `bash build/build.sh` output; the covers are Daniel's, made from his retouched wraparound art, `art/cover.png`.
+The files for the seventh-draft edition, with the interior illustrations: `drift.epub` (Kindle interior), `drift-cover-kindle.jpg` (1562×2500), `drift-interior.pdf` (6×9in paperback, 293 pages) and `drift-cover-paperback.pdf` (full wrap for a 294-page spine, 12.985×9.25in, cream paper). The two interiors are copies of `bash build/build.sh` output; the covers are Daniel's, made from his retouched wraparound art, `art/cover.png`.
 
 ### `art/` — illustrations
 
