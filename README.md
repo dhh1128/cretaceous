@@ -60,11 +60,11 @@ The story runs nineteen days <!-- @WF-story.span: 19d -->. A child dies in the V
 
 ### `publish/` — what goes to KDP
 
-The files uploaded for the fifth-draft edition: `drift.epub` (Kindle interior), `drift-cover-kindle.jpg` (1562×2500), `drift-interior.pdf` (6×9in paperback, 284 pages) and `drift-cover-paperback.pdf` (full wrap, 12.96×9.25in, cream paper). The two interiors are copies of `bash build/build.sh` output; the covers are Daniel's.
+The files for the seventh-draft edition, with the interior illustrations: `drift.epub` (Kindle interior), `drift-cover-kindle.jpg` (1562×2500), `drift-interior.pdf` (6×9in paperback, 293 pages) and `drift-cover-paperback.pdf` (full wrap for a 294-page spine, cream paper). The two interiors are copies of `bash build/build.sh` output; the covers are Daniel's, made from his retouched wraparound art, `art/cover.png`.
 
 ### `art/` — illustrations
 
-Finished illustrations, as the master files, named by scene id and a word: `D4.2-moths.png`. A layered file, where there is one, sits beside its PNG: `D19.4-wig-layout.xcf` is the GIMP composite the final D19.4 piece was redrawn from. Full color for the novel's web site and ink and wash for the book's interior, in one folder. `art/refs/` holds building blocks rather than finished pieces: reference images for characters and props (`omya.png`, `noli-1.png`, `noli-2.png`, `tooth-knife.png`, `nest.png`, `wig-front.png`, `wig-rear.png`), named by subject. The full character builds live in openart. The working list of candidates, the house style and the prompts are untracked notes in `.ignored/` until they settle.
+Finished illustrations, as the master files, named by scene id and a word: `D4.2-moths.png`. `cover.png` is the wraparound cover art without its lettering; the lettered covers are in `publish/`. A layered file, where there is one, sits beside its PNG: `D19.4-wig-layout.xcf` is the GIMP composite the final D19.4 piece was redrawn from. Full color for the novel's web site and ink and wash for the book's interior, in one folder. `art/refs/` holds building blocks rather than finished pieces: reference images for characters and props (`omya.png`, `noli-1.png`, `noli-2.png`, `tooth-knife.png`, `nest.png`, `wig-front.png`, `wig-rear.png`), named by subject. The full character builds live in openart. The working list of candidates, the house style and the prompts are untracked notes in `.ignored/` until they settle.
 
 ### `.ignored/` — working documents, untracked
 
